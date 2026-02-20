@@ -45,7 +45,7 @@ const Login = () => {
 
       <div className="glass-card rounded-xl p-8 w-full max-w-md z-10 animate-fade-in">
         <h1 className="text-4xl font-display text-foreground mb-2 tracking-wider">Sign In</h1>
-        <p className="text-muted-foreground mb-8">Welcome back to MovieFlix</p>
+        <p className="text-muted-foreground mb-8">Welcome back to Netflix</p>
 
         <form onSubmit={handleLogin} className="space-y-5">
           <div>
@@ -79,7 +79,7 @@ const Login = () => {
         </form>
 
         <p className="text-muted-foreground text-sm mt-6 text-center">
-          New to MovieFlix?{' '}
+          New to Netflix?{' '}
           <Link to="/register" className="text-primary hover:underline font-medium">
             Sign Up Now
           </Link>
