@@ -1,4 +1,4 @@
-## This is my deployed project url https://netflix-landing-page.lovable.app
+## Netflix Landing Page deployed project URL https://netflix-landing-page.lovable.app
 
 
 ## How can I edit this code?
