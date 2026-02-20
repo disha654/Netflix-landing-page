@@ -1,5 +1,5 @@
 const OMDB_API_KEY = '2fc3e97e';
-const OMDB_BASE_URL = 'http://www.omdbapi.com/';
+const OMDB_BASE_URL = 'https://www.omdbapi.com/';
 
 export interface Movie {
   Title: string;
