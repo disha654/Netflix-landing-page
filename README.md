@@ -1,4 +1,4 @@
-# Welcome to your Lovable project
+# Netflix landing page
 
 ## Project info
 
